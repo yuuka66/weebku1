@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontak Kami</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1 class="reveal">
+      <span>Kontak Kami</span>
+      </h1>
+  </header>
+
+  <nav>
+    <a href="index.html">Beranda</a>
+    <a href="bahaya.html">Bahaya</a>
+    <a href="tips.html">Tips</a>
+    <a href="tentang.html">Tentang</a>
+    <a href="kontak.html">Kontak</a>
+    <span></span>
+  </nav>
+
+  <div class="slider-container">
+    <div class="slider">
+      <div class="slide active"><img src="ardi.jpg" alt="gambar.contak">
+      </div>
+       <div class="slide active"><img src="sendy.jpg" alt="gambar.contak">
+       </div>
+        <div class="slide active"><img src="nasuha.jpg" alt="gambar.contak"></div>
+       <div class="slide active"><img src="contakku.jpg" alt="gambar.contak"></div>
+    </div>
+  </div>
+
+  <div class="contact-form">
+    <h2>Hubungi Kami</h2>
+    <p>Jika Anda ingin tahu lebih banyak tentang gerakan berhenti merokok, kirim pesan kepada kami:</p>
+    <form>
+      <input type="text" placeholder="Nama Anda" required>
+      <input type="email" placeholder="Email Anda" required>
+      <textarea rows="5" placeholder="Tulis pesan Anda di sini..." required></textarea>
+      <button type="submit">Kirim Pesan</button>
+    </form>
+  </div>
+
+  <footer>
+    <p>© 2025 Gerakan Berhenti Merokok</p>
+  </footer>
+
+  <script>
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.slide');
+    const totalSlides = slides.length;
+
+    function showNextSlide() {
+      slides[currentSlide].classList.remove('active');
+      currentSlide = (currentSlide + 1) % totalSlides;
+      slides[currentSlide].classList.add('active');
+    }
+
+    setInterval(showNextSlide, 2500);
+  </script>
+
+</body>
+</html>
